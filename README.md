@@ -7,8 +7,8 @@ source("trailing_barrier_price_delta.R")
 source("trailing_barrier_MC_check.R")
 trailing_put_MC_check()
 
-This will print a 3-line table with of Monte Carlo prices converging on the Laplace price 
-as expected. Then read the introductory comments in the file, play around with the 
+This will print a 3-line table of Monte Carlo prices converging on the Laplace price 
+as expected. Then read the introductory comments in the file, and play around with the 
 parameters a bit. See, it always works! Magic!
 
 CONTENTS
