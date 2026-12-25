@@ -3,8 +3,11 @@ GETTING STARTED IN R
 Save both R files in your R working directory and run:
 
 install.packages("pracma")  # Only required once
+
 source("trailing_barrier_price_delta.R")
+
 source("trailing_barrier_MC_check.R")
+
 trailing_put_MC_check()
 
 This will print a 3-line table of Monte Carlo prices converging on the Laplace price 
