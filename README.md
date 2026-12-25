@@ -57,4 +57,5 @@ Get started in Python by placing the files in a suitable directory and then runn
 at a Windows command prompt when in that directory:
 
 pip install mpmath
+
 python trailing_barrier_laplace.py
