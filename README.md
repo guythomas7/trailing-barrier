@@ -9,7 +9,7 @@ trailing_put_MC_check()
 
 This will print a 3-line table of Monte Carlo prices converging on the Laplace price 
 as expected. Then read the introductory comments in the file, and play around with the 
-parameters a bit. See, it always works! Magic!
+parameters a bit. It always works! Magic!
 
 CONTENTS
 
